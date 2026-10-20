@@ -5,6 +5,17 @@
 
 ---
 
+## 2026-10-21 00:59:19 · Claude (Opus 5.5) · Payda 4.3 (kod 7) dagitima hazirlandi
+
+**Ne yapıldı:** Payda.apk 4.3 surumuyle degistirildi. Yenilik: Mega AI'da sesle yazma icin mikrofon izni (yalniz ses, yalniz Payda sitesi).
+**Nerede:** Payda.apk
+**Durum:** bekliyor
+**Sonraki adım:** Push sonrasi indirme adresinden inen dosya sinanir; en son sitedeki surum dosyasi kod 7 / 4.3 yapilir.
+**Not:** Imza 4.2 ile ayni; kullanici telefonda denedi, calisiyor.
+**Kayıt anındaki HEAD:** git reposu değil
+
+---
+
 ## 2026-10-11 22:56:58 · Claude Code (Opus 5.5) · Payda 4.2 (kod 6) dagitima hazirlandi
 
 **Ne yapıldı:** Payda.apk 4.2 surumuyle degistirildi. Yenilikler: gorsele uzun basinca kaydet ve paylas menusu; sitedeki Indir dugmeleri icin dosya kaydetme koprusu (gorsel galeriye, metin Indirilenler klasorune).
