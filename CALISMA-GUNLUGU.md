@@ -5,6 +5,17 @@
 
 ---
 
+## 2027-01-01 15:52:39 · claude-opus-5-6 · Payda 4.5 (kod 9) dagitima hazirlandi
+
+**Ne yapıldı:** Payda.apk 4.5 surumuyle degistirildi: bakim ve guvenlik iyilestirmesi, daha kucuk dosya.
+**Nerede:** Payda.apk
+**Durum:** bekliyor
+**Sonraki adım:** Indirme adresinden inen dosya dogrulanir; sonra sitedeki surum dosyasi kod 9 / 4.5 yapilir.
+**Not:** Imza ve izinler 4.4 ile ayni. Cihazda denenmedi; kullanici dagitim talimati verdi.
+**Kayıt anındaki HEAD:** main @ 7f4b439, commit'lenmemiş değişiklik VAR
+
+---
+
 ## 2026-10-21 00:59:19 · Claude (Opus 5.5) · Payda 4.3 (kod 7) dagitima hazirlandi
 
 **Ne yapıldı:** Payda.apk 4.3 surumuyle degistirildi. Yenilik: Mega AI'da sesle yazma icin mikrofon izni (yalniz ses, yalniz Payda sitesi).
